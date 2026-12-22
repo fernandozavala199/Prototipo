@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HELP PLEASE - Únete a campañas solidarias y transforma vidas.">
+  <title>HELP PLEASE - Ayuda hoy, transforma vidas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="HELP PLEASE inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M32 56C17 46 7 38 7 24C7 14 14 8 22 8c5 0 8 3 10 6c2-3 5-6 10-6c8 0 15 6 15 16c0 14-10 22-25 32Z"/><path d="M15 40c8 0 10-7 17-7s9 7 17 7" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/><path d="M32 33v15" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text"><strong>HELP <em>PLEASE</em></strong><small>Juntos hacemos más <span>♡</span></small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#campanas">Campañas</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#como-ayudar">Cómo ayudar</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Buscar">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
+        <button class="btn btn-outline" id="loginBtn">Iniciar sesión</button>
+        <button class="btn btn-primary" data-scroll="#como-ayudar">Necesito ayuda</button>
+        <button class="menu-button" id="menuToggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="search-panel" id="searchPanel">
+      <input type="search" id="searchInput" placeholder="Busca una campaña..." aria-label="Buscar campaña">
+      <button id="closeSearch" aria-label="Cerrar búsqueda">×</button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Ayuda hoy,<br>transforma <span>vidas</span></h1>
+        <p>En HELP PLEASE conectamos corazones solidarios<br>con personas realmente necesitadas.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary btn-large" data-scroll="#campanas">
+            <span class="heart-icon">♥</span> Donar ahora
+          </button>
+          <button class="btn btn-outline btn-large" data-scroll="#como-ayudar">
+            <span class="people-icon">♟</span> Solicitar ayuda
+          </button>
+        </div>
+        <p class="tagline">Porque juntos podemos más</p>
+      </div>
+      <div class="hero-image" role="img" aria-label="Manos sosteniendo un corazón solidario">
+        <div class="hero-badge">
+          <span class="badge-heart">♡</span>
+          <strong>HELP PLEASE</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" id="beneficios">
+      <article>
+        <span class="benefit-icon shield">✓</span>
+        <div><strong>Seguro y confiable</strong><small>Tu donación llega a personas reales<br>protegidas</small></div>
+      </article>
+      <article>
+        <span class="benefit-icon bolt">ϟ</span>
+        <div><strong>Rápido y fácil</strong><small>Donar en un solo clic<br>desde tu móvil</small></div>
+      </article>
+      <article>
+        <span class="benefit-icon calendar">▣</span>
+        <div><strong>Transparente</strong><small>Seguimiento claro<br>de cada donación</small></div>
+      </article>
+      <article>
+        <span class="benefit-icon people">♟</span>
+        <div><strong>Para todos</strong><small>Apoyamos a cualquier<br>persona en necesidad</small></div>
+      </article>
+    </section>
+
+    <section class="campaign-section" id="campanas">
+      <div class="section-title">
+        <h2><span>▰</span> Campañas destacadas</h2>
+        <div class="filter-tabs" role="group" aria-label="Filtrar campañas">
+          <button class="filter active" data-filter="all">Todas</button>
+          <button class="filter" data-filter="health">Salud</button>
+          <button class="filter" data-filter="children">Niños</button>
+          <button class="filter" data-filter="emergency">Emergencia</button>
+        </div>
+      </div>
+
+      <div class="campaign-layout">
+        <div class="campaign-grid" id="campaignGrid">
+          <article class="campaign-card" data-category="children" data-title="útiles para un mejor futuro">
+            <div class="card-image image-children">
+              <span class="category-label label-pink">Niños</span>
+            </div>
+            <div class="card-body">
+              <h3>Útiles para un mejor futuro</h3>
+              <p>Ayuda a estudiantes vulnerables con útiles escolares.</p>
+              <div class="progress-meta"><strong>$660 / $1,200</strong><span>12 días</span></div>
+              <div class="progress"><i style="width:55%"></i></div>
+              <button class="btn btn-primary donate-button" data-campaign="Útiles para un mejor futuro">Donar ahora ♡</button>
+            </div>
+          </article>
+
+          <article class="campaign-card" data-category="health" data-title="tratamiento médico urgente">
+            <div class="card-image image-health">
+              <span class="category-label label-blue">Salud</span>
+            </div>
+            <div class="card-body">
+              <h3>Tratamiento médico urgente</h3>
+              <p>Apoyemos a una familia con tratamiento vital.</p>
+              <div class="progress-meta"><strong>$720 / $1,200</strong><span>16 días</span></div>
+              <div class="progress"><i style="width:60%"></i></div>
+              <button class="btn btn-primary donate-button" data-campaign="Tratamiento médico urgente">Donar ahora ♡</button>
+            </div>
+          </article>
+
+          <article class="campaign-card" data-category="emergency" data-title="gorra solidaria help please">
+            <div class="card-image image-solidarity">
+              <span class="category-label label-orange">Solidaridad</span>
+            </div>
+            <div class="card-body">
+              <h3>Gorra solidaria HELP PLEASE</h3>
+              <p>Tu apoyo puede devolverles esperanza. Ayudemos a quienes han sufrido desgracias a reconstruir sus vidas.</p>
+              <div class="progress-meta"><strong>Donación: $6</strong><span>Apoya la causa</span></div>
+              <div class="progress"><i style="width:99%"></i></div>
+              <button class="btn btn-primary donate-button" data-campaign="Gorra solidaria HELP PLEASE" data-fixed-amount="6">Donar $6 ♡</button>
+            </div>
+          </article>
+
+          <article class="campaign-card" data-category="emergency" data-title="camisa solidaria help please">
+            <div class="card-image image-shirt">
+              <span class="category-label label-orange">Solidaridad</span>
+            </div>
+            <div class="card-body">
+              <h3>Camisa solidaria HELP PLEASE</h3>
+              <p>Viste solidaridad y ayuda a quienes han sufrido desgracias a recuperar la esperanza.</p>
+              <div class="progress-meta"><strong>Donación: $12</strong><span>Apoya la causa</span></div>
+              <div class="progress"><i style="width:99%"></i></div>
+              <button class="btn btn-primary donate-button" data-campaign="Camisa solidaria HELP PLEASE" data-fixed-amount="12">Donar $12 ♡</button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="help-card" id="como-ayudar">
+          <div class="help-icon">♟</div>
+          <h3>¿Necesitas ayuda?</h3>
+          <p>Estamos aquí para ayudarte.<br>Cuéntanos tu historia.</p>
+          <button class="btn btn-primary" id="requestHelp">Solicitar ayuda →</button>
+          <div class="divider"><span>o</span></div>
+          <div class="mini-heart">♡</div>
+          <strong>No estás solo ♡</strong>
+        </aside>
+      </div>
+    </section>
+
+    <section class="impact-section" id="donde-ayudan">
+      <div class="impact-heading">
+        <span>Tu apoyo tiene un destino real</span>
+        <h2>¿Dónde murieron las 63 víctimas de las lluvias en Ecuador?</h2>
+        <p>Cada punto representa una persona fallecida y su color indica el evento. Las donaciones ayudan a apoyar a las familias afectadas y a quienes perdieron sus hogares.</p>
+      </div>
+
+      <div class="impact-grid">
+        <article class="impact-card impact-map">
+          <img src="mapa-victimas-ecuador-foto.png" alt="Mapa de Ecuador con los casos de víctimas por provincia">
+          <div class="impact-copy">
+            <h3>El Niño en Ecuador: el mapa de las 63 vidas perdidas por provincia</h3>
+            <p>Guayas, Manabí y Los Ríos reúnen casi la mitad de las víctimas. Los deslizamientos ocurren menos que las inundaciones, pero resultan mucho más letales.</p>
+          </div>
+        </article>
+
+        <article class="impact-card">
+          <img src="inundacion-ecuador-foto.png" alt="Familias afectadas por inundaciones en Ecuador">
+          <div class="impact-copy">
+            <h3>Ayuda para reconstruir vidas</h3>
+            <p>Las lluvias dejaron hogares inundados, pérdidas materiales y familias que necesitan apoyo urgente. Tu donación puede ayudar con vivienda, alimentos, higiene y recuperación.</p>
+          </div>
+        </article>
+
+        <article class="impact-card">
+          <img src="deslizamientos-ecuador-foto.png" alt="Viviendas afectadas por un deslizamiento en Ecuador">
+          <div class="impact-copy">
+            <h3>Los deslizamientos son más letales que las inundaciones</h3>
+            <p>Las viviendas de la cuarta etapa del barrio Estado quedaron afectadas por el deslizamiento ocurrido en el sector de Cerro Colorado, en el cantón Cuenca. Las inundaciones causaron 27 muertes y los deslizamientos 24. La diferencia es que los deslizamientos son más rápidos y pueden destruir viviendas en segundos.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="impact-note">
+        <strong>63 vidas perdidas</strong>
+        <span>Las provincias más afectadas fueron Guayas, Manabí y Los Ríos.</span>
+      </div>
+
+      <article class="news-feature">
+        <div class="news-label">Información importante</div>
+        <div class="news-content">
+          <h2>¿Todas las muertes se deben a El Niño?</h2>
+          <p>La SNGR registra estas muertes como eventos por lluvias con incidencia de El Niño, pero no detalla cuánto influyó el fenómeno en cada caso.</p>
+          <p class="news-warning">La institución advierte que <strong>sus cifras pueden variar mientras continúa el levantamiento de información</strong>.</p>
+        </div>
+        <div class="news-images">
+          <img src="noticia-inundacion.png" alt="Persona afectada por una inundación">
+          <img src="noticia-mapa-85.png" alt="Mapa de las 85 vidas perdidas por provincia">
+        </div>
+      </article>
+    </section>
+
+    <section class="stats" id="nosotros">
+      <div><span class="stat-icon">♟</span><p><strong>+10.000</strong><small>Personas ayudadas</small></p></div>
+      <div><span class="stat-icon">♡</span><p><strong>+$500.000</strong><small>Donaciones realizadas</small></p></div>
+      <div><span class="stat-icon">🤝</span><p><strong>Juntos por una</strong><small>Ecuador más solidario</small></p></div>
+      <div class="thanks">Gracias por ser parte de HELPPLEASE ♡</div>
+      <button class="back-top" id="backTop" aria-label="Volver arriba">↑</button>
+    </section>
+  </main>
+
+  <div class="modal" id="donationModal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar">×</button>
+      <div class="modal-heart">♡</div>
+      <h2>Haz tu donación</h2>
+      <p id="modalCampaign">Selecciona el monto que deseas aportar.</p>
+      <div class="amount-options">
+        <button data-amount="6">$6</button>
+        <button data-amount="12">$12</button>
+        <button data-amount="10">$10</button>
+        <button data-amount="25">$25</button>
+        <button data-amount="50">$50</button>
+      </div>
+      <label>Monto personalizado ($)<input type="number" id="customAmount" min="1" placeholder="Otra cantidad"></label>
+      <button class="btn btn-primary modal-donate" id="confirmDonation">Continuar donación</button>
+    </div>
+  </div>
+
+  <div class="modal help-modal" id="helpModal" aria-hidden="true">
+    <div class="modal-content help-modal-content">
+      <button class="modal-close" id="closeHelpModal" aria-label="Cerrar">×</button>
+      <div class="modal-heart">♡</div>
+      <h2>Cuéntanos tu situación</h2>
+      <p>Tu historia puede ayudar a otros a comprender lo que necesitas.</p>
+      <form id="helpForm">
+        <label>¿Qué desgracia has vivido?
+          <textarea id="situation" rows="4" placeholder="Cuéntanos qué ocurrió..." required></textarea>
+        </label>
+        <label>¿Qué necesitas?
+          <textarea id="needs" rows="3" placeholder="Explica qué apoyo o ayuda necesitas..." required></textarea>
+        </label>
+        <label>¿Qué has perdido?
+          <textarea id="losses" rows="3" placeholder="Describe qué pertenencias, recursos o cosas has perdido..." required></textarea>
+        </label>
+        <label class="photo-upload" for="helpPhotos">
+          <span>Subir fotos de lo sucedido</span>
+          <small>Puedes seleccionar todas las fotos que quieras</small>
+          <input type="file" id="helpPhotos" accept="image/*" multiple>
+        </label>
+        <div class="photo-preview" id="photoPreview" aria-live="polite"></div>
+        <button class="btn btn-primary modal-donate" type="submit">Enviar solicitud de ayuda</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
